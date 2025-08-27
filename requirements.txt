@@ -1,0 +1,8 @@
+fastmcp
+mcp
+readabilipy
+markdownify
+httpx
+pypdf
+python-docx
+pydantic
